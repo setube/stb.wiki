@@ -36,7 +36,7 @@ docker pull ghcr.io/setube/stb:latest
 
 ## 构建镜像
 ```
-docker build -t setube/stb:latest
+docker build -t setube/stb:latest .
 或者
 docker build -t ghcr.io/setube/stb:latest .
 ```
