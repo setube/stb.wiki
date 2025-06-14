@@ -1,3 +1,6 @@
+# 宝塔安装
+https://github.com/setube/stb/wiki/bt_install
+
 # Linux
 
 ## 下载源码
