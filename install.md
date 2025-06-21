@@ -5,7 +5,7 @@ https://github.com/setube/stb/wiki/bt_install
 
 ## 下载源码
 ```
-git https://github.com/setube/stb.git
+git clone https://github.com/setube/stb.git
 ```
 
 ## 安装依赖
